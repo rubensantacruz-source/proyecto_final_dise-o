@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiendaVerde | Inicio</title>
+
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  
+  <header class="header">
+    <div class="header__logo">
+      <img src="img/logo.png" alt="Logo de TiendaVerde" class="header__logo-img">
+      <span class="header__nombre">TiendaVerde</span>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ CONTENIDO PRINCIPAL ============ -->
+  <main>
+
+    <section class="hero" id="inicio">
+      <h1 class="hero__titulo">Productos naturales para tu día a día</h1>
+      <p class="hero__descripcion">
+        Descubre una selección de productos ecológicos pensados para cuidar
+        de ti y del planeta.
+      </p>
+      <a href="#productos" class="btn btn--primario">Ver productos</a>
+    </section>
+
+    <!-- Sección de productos destacados: CSS Grid -->
+    <section class="productos" id="productos">
+      <h2 class="productos__titulo">Productos destacados</h2>
+
+      <div class="productos__grid">
+
+        <!-- Tarjeta de producto 1 -->
+        <article class="tarjeta">
+          <div class="tarjeta__img-box">
+            <img src="img/producto1.jpg" alt="Jabón artesanal natural">
+          </div>
+          <h3 class="tarjeta__titulo">Jabón artesanal</h3>
+          <p class="tarjeta__precio">S/ 15.00</p>
+        </article>
+
+        <!-- Tarjeta de producto 2 -->
+        <article class="tarjeta">
+          <div class="tarjeta__img-box">
+            <img src="img/producto2.jpg" alt="Shampoo sólido ecológico">
+          </div>
+          <h3 class="tarjeta__titulo">Shampoo sólido</h3>
+          <p class="tarjeta__precio">S/ 22.00</p>
+        </article>
+
+        <!-- Tarjeta de producto 3 -->
+        <article class="tarjeta">
+          <div class="tarjeta__img-box">
+            <img src="img/producto3.jpg" alt="Crema hidratante natural">
+          </div>
+          <h3 class="tarjeta__titulo">Crema hidratante</h3>
+          <p class="tarjeta__precio">S/ 28.00</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sección de formulario de contacto -->
+    <section class="contacto" id="contacto">
+      <h2 class="contacto__titulo">Contáctanos</h2>
+
+      <form class="contacto__form">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <button type="submit" class="btn btn--primario">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="footer">
+    <p>&copy; 2026 TiendaVerde. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
